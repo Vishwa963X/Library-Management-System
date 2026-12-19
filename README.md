@@ -1,14 +1,23 @@
-# Library Management System (Python + SQLite)
+ 📚 Library Management System
 
-Features: B.Tech branch/subject-wise books, add/search/delete, member add,
-issue/return, due date (14 din), late fine (Rs.5/day), issued list.
-Data `library.db` file me save hota hai.
+A terminal-based Library Management System built with Python and SQLite. Books are organized by B.Tech branch and subject.
 
-## Files
-- main.py      - menu aur user input
-- database.py  - SQLite queries
-- subjects.py  - B.Tech branches aur subjects ki list (yahan naya subject add kar sakte hain)
+## Features
 
+- Add, search and delete books
+- Browse books by B.Tech branch and subject
+- Add and view members
+- Issue books (14-day due date) and return them
+- Automatic late fine (₹5 per day)
+- Data saved in a local `library.db` file
 
+## Project Structure
+
+```
+library_management/
+├── main.py        # Menu and user input
+├── database.py    # SQLite queries
+├── subjects.py    # B.Tech branches and subjects
+└── README.md
 
 

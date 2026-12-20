@@ -1,6 +1,3 @@
-"""Library Management System - Terminal based (Python + SQLite)
-Run:  python main.py
-"""
 from datetime import date
 import database as db
 from subjects import BRANCHES, SAMPLE_BOOKS

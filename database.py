@@ -1,4 +1,3 @@
-"""Database layer: SQLite tables aur saare queries yahan hain."""
 import sqlite3
 from datetime import date, timedelta
 

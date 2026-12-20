@@ -1,6 +1,3 @@
-"""B.Tech ke branches aur unke subjects ki list.
-Naya subject chahiye to bas yahan list me add kar dein."""
-
 BRANCHES = {
     "First Year (Common)": [
         "Engineering Mathematics", "Engineering Physics", "Engineering Chemistry",
